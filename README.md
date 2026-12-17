@@ -195,7 +195,7 @@ Formación integral en tecnología, sistemas de información, análisis y gesti�
 ## 🌍 Idiomas
 
 - 🇪🇸 **Español**: Nativo
-- 🇬🇧 **Inglés**: B1+ (Intermedio-Avanzado)
+- 🇬🇧 **Inglés**: B2 (Intermedio)
 
 ---
 
